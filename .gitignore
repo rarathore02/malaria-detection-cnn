@@ -1,0 +1,12 @@
+# Ignore the raw dataset folders
+data/
+cell_images/
+
+# Ignore the Python virtual environment structures
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Ignore Mac system files
+.DS_Store
